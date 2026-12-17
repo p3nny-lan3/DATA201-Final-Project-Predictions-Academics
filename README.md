@@ -1,6 +1,10 @@
-# Predicting Student Dropout and Academic Success
-DATA 201 Final Project, Fall 2026 
-Rin Hwang
+# Predicting Student Dropout and Academic Success  
+
+DATA 201 Final Project, Fall 2026  
+
+Rin Hwang  
+
+---
 
 ## Prediction Question
 Can enrollment details, background info, economic indicators, and first-year academic performance predict whether an undergraduate student will **Graduate**, stay **Enrolled**, or **Drop Out**?
